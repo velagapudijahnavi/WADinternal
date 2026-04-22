@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+<script src="./login.js" defer></script>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="header">
+  <nav>
+    <h1>Shopping Cart App</h1>
+    <button id="logout-btn" style="display:none;">Logout</button>
+  </nav>
+</header>
+    <div class="form-container" id="form-container">
+        <!-- Login Form -->
+        <form id="login-form" class="form active">
+            <h2>Login</h2>
+            <div class="input-group">
+                <label for="login-email">Email:</label>
+                <input type="email" id="login-email" name="email" required>
+                <span class="error-msg" id="login-email-error"></span>
+            </div>
+            <div class="input-group">
+                <label for="login-password">Password:</label>
+                <input type="password" id="login-password" name="password" required>
+                <span class="error-msg" id="login-password-error"></span>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+
+        <!-- Registration Form -->
+        <form id="register-form" class="form">
+            <h2>Register</h2>
+            <div class="input-group">
+                <label for="reg-name">Full Name:</label>
+                <input type="text" id="reg-name" name="name" required>
+                <span class="error-msg" id="reg-name-error"></span>
+            </div>
+            <div class="input-group">
+                <label for="reg-email">Email:</label>
+                <input type="email" id="reg-email" name="email" required>
+                <span class="error-msg" id="reg-email-error"></span>
+            </div>
+            <div class="input-group">
+                <label for="reg-password">Password:</label>
+                <input type="password" id="reg-password" name="password" required>
+                <span class="error-msg" id="reg-password-error"></span>
+            </div>
+            <div class="input-group">
+                <label for="reg-confirm-password">Confirm Password:</label>
+                <input type="password" id="reg-confirm-password" name="confirm-password" required>
+                <span class="error-msg" id="reg-confirm-password-error"></span>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+
+        <div class="toggle-form">
+            <button id="toggle-login" type="button">Don't have an account? Register</button>
+            <button id="toggle-register" type="button">Already have an account? Login</button>
+        </div>
+    </div>
+
+    <!-- Cart Section -->
+    <main id="cart-container" style="display:none;">
+      <section id="products-section">
+        <h2>Products</h2>
+        <div id="products-grid" class="products-grid"></div>
+      </section>
+      <section id="cart-section">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <div class="cart-total">
+          <strong>Total: $<span id="cart-total">0.00</span></strong>
+        </div>
+        <button id="clear-cart">Clear Cart</button>
+      </section>
+    </main>
+  </body>
+</html>
